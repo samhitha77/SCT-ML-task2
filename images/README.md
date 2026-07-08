@@ -1,1 +1,1 @@
-output images for task2
+## Output Images for SCT-TASK2 
